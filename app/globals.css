@@ -1,0 +1,86 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  /* Event Management, Media & Entertainment Palette (Vibrant Purple + Magenta + Warm Gold) */
+  --color-primary: #9316a8;
+  --color-primary-dark: #1f0630;
+  --color-primary-deep: #11031c;
+  --color-primary-hover: #7a108c;
+  --color-primary-soft: #f5e8fa;
+  --color-accent: #f59e0b;
+  --color-accent-pink: #d81b60;
+
+  /* Typography Colors */
+  --color-heading: #1c0b2b;
+  --color-text: #3d314a;
+  --color-text-muted: #6b5e7a;
+
+  /* Surfaces, Borders & Shadows */
+  --color-bg-main: #ffffff;
+  --color-bg-soft: #faf5ff;
+  --color-card: #ffffff;
+  --color-border: #eadcf5;
+  --color-shadow: rgba(31, 6, 48, 0.1);
+}
+
+.hero-surface {
+  background: radial-gradient(circle at 20% 20%, rgba(147, 22, 168, 0.45) 0%, rgba(28, 8, 46, 0.92) 55%, #11031c 100%);
+}
+
+.dark-purple-surface {
+  background: radial-gradient(circle at 50% 0%, #58127a 0%, #2b0740 50%, #150321 100%);
+}
+
+.gradient-cta {
+  background: linear-gradient(90deg, #9c27b0 0%, #d81b60 55%, #ff9800 100%);
+}
+
+.gradient-cta:hover {
+  background: linear-gradient(90deg, #871f99 0%, #c2185b 55%, #f57c00 100%);
+}
+
+.gradient-text-accent {
+  background: linear-gradient(90deg, #9c27b0 0%, #e91e63 60%, #ff9800 100%);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html {
+  width: 100%;
+  scroll-behavior: smooth;
+  overflow-x: clip;
+  scroll-padding-top: 90px;
+}
+
+body {
+  width: 100%;
+  min-width: 0;
+  margin: 0;
+  overflow-x: clip;
+  position: relative;
+  color: var(--color-text);
+  background: var(--color-bg-main);
+  font-family: var(--font-site, 'Plus Jakarta Sans', system-ui, sans-serif);
+  font-size: 18px;
+  line-height: 1.75;
+}
+
+button,
+input,
+textarea,
+select {
+  font: inherit;
+}
+
+h1,
+h2,
+h3,
+h4 {
+  font-family: var(--font-display-site, 'Plus Jakarta Sans', system-ui, sans-serif);
+}

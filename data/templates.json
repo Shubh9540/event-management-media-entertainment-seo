@@ -1,0 +1,504 @@
+{
+  "common": {
+    "theme": {
+      "fontFamily": "Plus Jakarta Sans",
+      "displayFontFamily": "Plus Jakarta Sans"
+    }
+  },
+  "categories": {
+    "Event": {
+      "sections": {
+        "Hero": {
+          "variants": {
+            "EventHero2": {
+              "eyebrow": "EVENT MANAGEMENT  |  MEDIA  |  ENTERTAINMENT",
+              "headlineTop": "Crafting",
+              "headlineAccent": "Experiences,",
+              "headlineBottom": "Creating Lasting Memories",
+              "subtitle": "A full-service event management and media & entertainment company delivering creative, engaging, and unforgettable experiences.",
+              "ctaLabel": "Plan Your Event",
+              "ctaHref": "#services",
+              "features": [
+                {
+                  "icon": "corporate",
+                  "label": "Corporate Events"
+                },
+                {
+                  "icon": "live",
+                  "label": "Live Shows"
+                },
+                {
+                  "icon": "brand",
+                  "label": "Brand Activation"
+                },
+                {
+                  "icon": "media",
+                  "label": "Media & Production"
+                }
+              ],
+              "backgroundImage": "/event/hero-concert-ev2.webp",
+              "backgroundImageAlt": "Grand concert and event stage illuminated by purple and golden spotlights",
+              "form": {
+                "title": "Event Enquiry Form",
+                "namePlaceholder": "Full Name *",
+                "emailPlaceholder": "Email Address *",
+                "phonePlaceholder": "Phone Number *",
+                "datePlaceholder": "Event Date",
+                "eventTypePlaceholder": "Event Type *",
+                "eventTypeOptions": [
+                  "Corporate Events",
+                  "Social Events",
+                  "Live Entertainment",
+                  "Media Production",
+                  "Brand Activation"
+                ],
+                "requirementsPlaceholder": "Your Requirements *",
+                "submitLabel": "Submit Enquiry",
+                "successMessage": "Thank you! Our event planning team has received your enquiry and will connect with you shortly.",
+                "errorMessage": "Please fill in your full name, email address, and phone number to submit."
+              }
+            }
+          }
+        },
+        "AboutUs": {
+          "variants": {
+            "EventAboutUs2": {
+              "eyebrow": "ABOUT US",
+              "titleLine1": "Your Partner in",
+              "titleAccent": "Events & Entertainment",
+              "description": "We specialize in end-to-end event management and media & entertainment solutions—from concept to execution. Our creative team brings ideas to life through impactful events, immersive experiences, and high-quality media productions.",
+              "mainImage": "/event/about-banquet-ev2.webp",
+              "mainImageAlt": "Luxury indoor gala banquet hall with crystal chandelier and floral centerpieces",
+              "insetImage": "/event/about-production-ev2.webp",
+              "insetImageAlt": "Professional videographer filming a live stage event with purple lighting",
+              "highlights": [
+                {
+                  "icon": "planning",
+                  "label": "Creative Planning"
+                },
+                {
+                  "icon": "execution",
+                  "label": "Flawless Execution"
+                },
+                {
+                  "icon": "memorable",
+                  "label": "Memorable Experiences"
+                }
+              ]
+            }
+          }
+        },
+        "Services": {
+          "variants": {
+            "EventServices2": {
+              "eyebrow": "OUR SERVICES",
+              "titleDark": "Comprehensive Event & Entertainment",
+              "titleAccent": "Solutions",
+              "items": [
+                {
+                  "icon": "corporate",
+                  "title": "Corporate Events",
+                  "description": "Conferences, product launches, annual meets and more.",
+                  "image": "/event/service-corporate-ev2.webp",
+                  "alt": "Modern corporate conference auditorium stage with audience"
+                },
+                {
+                  "icon": "social",
+                  "title": "Social Events",
+                  "description": "Weddings, parties, celebrations and private gatherings.",
+                  "image": "/event/service-social-ev2.webp",
+                  "alt": "Luxury wedding and social celebration floral stage setup"
+                },
+                {
+                  "icon": "live",
+                  "title": "Live Entertainment",
+                  "description": "Artist management, concerts, shows and touring events.",
+                  "image": "/event/service-live-ev2.webp",
+                  "alt": "Live music concert stage with vibrant purple and pink lights"
+                },
+                {
+                  "icon": "media",
+                  "title": "Media Production",
+                  "description": "Video production, brand films, commercials and digital content.",
+                  "image": "/event/service-media-ev2.webp",
+                  "alt": "Cinema camera and studio lighting for media production"
+                },
+                {
+                  "icon": "brand",
+                  "title": "Brand Activation",
+                  "description": "Experiential campaigns, activations and promotional events.",
+                  "image": "/event/service-brand-ev2.webp",
+                  "alt": "Modern brand activation exhibition booth in event hall"
+                }
+              ]
+            }
+          }
+        },
+        "WhyChooseUs": {
+          "variants": {
+            "EventWhyChooseUs2": {
+              "eyebrow": "WHY CHOOSE US",
+              "titleLine1": "Creating Events That",
+              "titleAccent": "Inspire & Engage",
+              "subtitle": "We combine creativity, experience, and flawless execution to deliver events that leave a lasting impact.",
+              "topImage": "/event/service-live-ev2.webp",
+              "topImageAlt": "High-energy live concert stage production with purple spotlights",
+              "bottomImage": "/event/why-outdoor-ev2.webp",
+              "bottomImageAlt": "Outdoor luxury wedding and evening gala reception with warm lights",
+              "features": [
+                {
+                  "icon": "team",
+                  "title": "Experienced Team",
+                  "description": "A skilled and creative team with proven event expertise."
+                },
+                {
+                  "icon": "concepts",
+                  "title": "Creative Concepts",
+                  "description": "Unique ideas tailored to your brand and audience."
+                },
+                {
+                  "icon": "execution",
+                  "title": "End-to-End Execution",
+                  "description": "From planning to production, we handle it all seamlessly."
+                },
+                {
+                  "icon": "client",
+                  "title": "Client-Focused Approach",
+                  "description": "Customized solutions with a focus on your goals."
+                }
+              ]
+            }
+          }
+        },
+        "Achievements": {
+          "variants": {
+            "EventAchievements2": {
+              "eyebrow": "OUR ACHIEVEMENTS",
+              "titleLight": "Events That Speak in",
+              "titleAccent": "Numbers",
+              "subtitle": "A track record of successful events, happy clients, and unforgettable experiences.",
+              "backgroundImage": "/event/service-live-ev2.webp",
+              "backgroundImageAlt": "Enthusiastic festival crowd under vibrant purple stage lights",
+              "items": [
+                {
+                  "icon": "events",
+                  "value": "500+",
+                  "label": "Events Managed"
+                },
+                {
+                  "icon": "clients",
+                  "value": "250+",
+                  "label": "Happy Clients"
+                },
+                {
+                  "icon": "awards",
+                  "value": "50+",
+                  "label": "Awards & Recognition"
+                },
+                {
+                  "icon": "experience",
+                  "value": "10+",
+                  "label": "Years of Experience"
+                }
+              ]
+            }
+          }
+        },
+        "Testimonials": {
+          "variants": {
+            "EventTestimonials2": {
+              "eyebrow": "TESTIMONIALS",
+              "titleDark": "What Our",
+              "titleAccent": "Clients Say",
+              "subtitle": "Hear from our valued clients who have trusted us to bring their events and brand experiences to life.",
+              "items": [
+                {
+                  "quote": "The team executed our annual conference flawlessly. From planning to on-site management, everything was professional and perfectly organized.",
+                  "rating": 5,
+                  "name": "Priya Sharma",
+                  "role": "Marketing Head",
+                  "company": "TechNova Solutions",
+                  "avatar": "/event/avatar-priya-ev2.webp",
+                  "avatarAlt": "Priya Sharma portrait"
+                },
+                {
+                  "quote": "A truly creative and reliable events partner. They brought fresh ideas, great attention to detail, and delivered an unforgettable brand launch for us.",
+                  "rating": 5,
+                  "name": "Rohit Mehta",
+                  "role": "Brand Manager",
+                  "company": "Axis Marketing",
+                  "avatar": "/event/avatar-rohit-ev2.webp",
+                  "avatarAlt": "Rohit Mehta portrait"
+                },
+                {
+                  "quote": "From concept to execution, the experience was seamless. The event got fantastic feedback from our audience and stakeholders.",
+                  "rating": 5,
+                  "name": "Ananya Kapoor",
+                  "role": "Event Director",
+                  "company": "Pixel Media",
+                  "avatar": "/event/avatar-ananya-ev2.webp",
+                  "avatarAlt": "Ananya Kapoor portrait"
+                },
+                {
+                  "quote": "Their live production and media coverage elevated our flagship summit beyond expectations. Every cue and transition ran right on schedule.",
+                  "rating": 5,
+                  "name": "Vikram Nair",
+                  "role": "VP Communications",
+                  "company": "Vanguard Corp",
+                  "avatar": "/event/avatar-vikram-ev2.webp",
+                  "avatarAlt": "Vikram Nair portrait"
+                }
+              ]
+            }
+          }
+        },
+        "Partners": {
+          "variants": {
+            "EventPartners2": {
+              "eyebrow": "OUR SPONSORS",
+              "titleLight": "Trusted by",
+              "titleAccent": "Leading Brands",
+              "subtitle": "We're proud to collaborate with renowned brands who trust us to deliver exceptional events.",
+              "items": [
+                {
+                  "name": "TATA",
+                  "logo": "/event/sponsors/tata.svg",
+                  "alt": "TATA logo"
+                },
+                {
+                  "name": "Reliance Industries Limited",
+                  "logo": "/event/sponsors/reliance.svg",
+                  "alt": "Reliance Industries Limited logo"
+                },
+                {
+                  "name": "Infosys",
+                  "logo": "/event/sponsors/infosys.svg",
+                  "alt": "Infosys logo"
+                },
+                {
+                  "name": "Google",
+                  "logo": "/event/sponsors/google.svg",
+                  "alt": "Google logo"
+                },
+                {
+                  "name": "amazon",
+                  "logo": "/event/sponsors/amazon.svg",
+                  "alt": "Amazon logo"
+                },
+                {
+                  "name": "Microsoft",
+                  "logo": "/event/sponsors/microsoft.svg",
+                  "alt": "Microsoft logo"
+                },
+                {
+                  "name": "Adobe",
+                  "logo": "/event/sponsors/adobe.svg",
+                  "alt": "Adobe logo"
+                },
+                {
+                  "name": "Coca-Cola",
+                  "logo": "/event/sponsors/cocacola.svg",
+                  "alt": "Coca-Cola logo"
+                },
+                {
+                  "name": "SAMSUNG",
+                  "logo": "/event/sponsors/samsung.svg",
+                  "alt": "Samsung logo"
+                },
+                {
+                  "name": "Nestlé",
+                  "logo": "/event/sponsors/nestle.svg",
+                  "alt": "Nestle logo"
+                }
+              ]
+            }
+          }
+        },
+        "Faq": {
+          "variants": {
+            "EventFaq2": {
+              "eyebrow": "FAQS",
+              "titleLine1": "Frequently Asked",
+              "titleAccent": "Questions",
+              "subtitle": "Find quick answers to common questions about our events, services, and process.",
+              "topImage": "/event/about-banquet-ev2.webp",
+              "topImageAlt": "Luxury gala reception banquet hall with floral centerpieces",
+              "bottomImage": "/event/service-live-ev2.webp",
+              "bottomImageAlt": "Live concert stage production with vibrant lighting",
+              "items": [
+                {
+                  "question": "What types of events do you manage?",
+                  "answer": "We manage a wide range of events including corporate events, product launches, conferences, weddings, social gatherings, live shows, and brand activations."
+                },
+                {
+                  "question": "Do you offer end-to-end event management?",
+                  "answer": "Yes, we handle everything from initial concept ideation, venue sourcing, and stage design to artist booking, AV production, and on-site coordination."
+                },
+                {
+                  "question": "Can you handle both small and large-scale events?",
+                  "answer": "Absolutely. Whether it is an intimate executive boardroom summit or a multi-thousand-attendee music festival, our team scales seamlessly to your requirements."
+                },
+                {
+                  "question": "Do you provide event design and production services?",
+                  "answer": "Yes, our in-house creative and technical production studio delivers 3D stage design, lighting, sound engineering, LED visuals, and multi-camera video production."
+                },
+                {
+                  "question": "How far in advance should we book your services?",
+                  "answer": "We recommend reaching out 4 to 8 weeks ahead for corporate or brand events, and 3 to 6 months in advance for large-scale concerts or destination weddings."
+                }
+              ]
+            }
+          }
+        },
+        "Gallery": {
+          "variants": {
+            "EventGallery2": {
+              "eyebrow": "OUR GALLERY",
+              "titleLight": "Explore Our",
+              "titleAccent": "Event Highlights",
+              "subtitle": "A glimpse of our recent events, productions, and memorable experiences.",
+              "photosTabLabel": "Photos",
+              "videosTabLabel": "Videos",
+              "items": [
+                {
+                  "type": "photo",
+                  "src": "/event/about-banquet-ev2.webp",
+                  "alt": "Luxury gala dinner reception with crystal chandelier",
+                  "title": "Annual Corporate Gala Night"
+                },
+                {
+                  "type": "photo",
+                  "src": "/event/service-live-ev2.webp",
+                  "alt": "Live concert stage with purple and magenta spotlights",
+                  "title": "Live Music Festival Production"
+                },
+                {
+                  "type": "photo",
+                  "src": "/event/service-social-ev2.webp",
+                  "alt": "Grand floral arch wedding stage with warm lights",
+                  "title": "Royal Destination Wedding Stage"
+                },
+                {
+                  "type": "photo",
+                  "src": "/event/service-corporate-ev2.webp",
+                  "alt": "Corporate conference auditorium and keynote stage",
+                  "title": "Global Leadership Summit"
+                },
+                {
+                  "type": "photo",
+                  "src": "/event/service-brand-ev2.webp",
+                  "alt": "Modern brand activation exhibition booth",
+                  "title": "Interactive Brand Expo Pavilion"
+                },
+                {
+                  "type": "photo",
+                  "src": "/event/gallery-conference-ev2.webp",
+                  "alt": "Audience seated at an indoor corporate seminar",
+                  "title": "Tech Innovation Conference"
+                },
+                {
+                  "type": "video",
+                  "src": "/event/about-production-ev2.webp",
+                  "alt": "Videographer filming a live stage performance",
+                  "title": "Live Concert Aftermovie Shoot",
+                  "videoUrl": "https://assets.mixkit.co/videos/48507/48507-720.mp4"
+                },
+                {
+                  "type": "video",
+                  "src": "/event/why-outdoor-ev2.webp",
+                  "alt": "Outdoor evening reception illuminated by warm string lights",
+                  "title": "Evening Gala Highlights Reel",
+                  "videoUrl": "https://assets.mixkit.co/videos/14084/14084-720.mp4"
+                }
+              ]
+            }
+          }
+        },
+        "Locations": {
+          "variants": {
+            "EventLocations2": {
+              "eyebrow": "OUR LOCATIONS",
+              "titleDark": "Event Services Across",
+              "titleAccent": "Major Cities",
+              "subtitle": "Delivering exceptional event and entertainment solutions in key cities across India.",
+              "prefix": "Events in",
+              "cities": [
+                "Delhi",
+                "Mumbai",
+                "Bengaluru",
+                "Lucknow",
+                "Kolkata",
+                "Noida",
+                "Navi Mumbai",
+                "Mysuru",
+                "Kanpur",
+                "Jaipur",
+                "Gurugram",
+                "Thane",
+                "Chennai",
+                "Indore",
+                "Udaipur",
+                "Faridabad",
+                "Pune",
+                "Hyderabad",
+                "Bhopal",
+                "Ahmedabad",
+                "Ghaziabad",
+                "Nagpur",
+                "Visakhapatnam",
+                "Surat",
+                "Chandigarh"
+              ]
+            }
+          }
+        }
+      }
+    }
+  },
+  "pages": {
+    "home": {
+      "components": [
+        {
+          "key": "Hero",
+          "component": "EventHero2"
+        },
+        {
+          "key": "AboutUs",
+          "component": "EventAboutUs2"
+        },
+        {
+          "key": "Services",
+          "component": "EventServices2"
+        },
+        {
+          "key": "WhyChooseUs",
+          "component": "EventWhyChooseUs2"
+        },
+        {
+          "key": "Achievements",
+          "component": "EventAchievements2"
+        },
+        {
+          "key": "Testimonials",
+          "component": "EventTestimonials2"
+        },
+        {
+          "key": "Partners",
+          "component": "EventPartners2"
+        },
+        {
+          "key": "Faq",
+          "component": "EventFaq2"
+        },
+        {
+          "key": "Gallery",
+          "component": "EventGallery2"
+        },
+        {
+          "key": "Locations",
+          "component": "EventLocations2"
+        }
+      ]
+    }
+  }
+}
