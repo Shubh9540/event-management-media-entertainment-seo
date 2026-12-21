@@ -423,31 +423,106 @@
               "subtitle": "Delivering exceptional event and entertainment solutions in key cities across India.",
               "prefix": "Events in",
               "cities": [
-                "Delhi",
-                "Mumbai",
-                "Bengaluru",
-                "Lucknow",
-                "Kolkata",
-                "Noida",
-                "Navi Mumbai",
-                "Mysuru",
-                "Kanpur",
-                "Jaipur",
-                "Gurugram",
-                "Thane",
-                "Chennai",
-                "Indore",
-                "Udaipur",
-                "Faridabad",
-                "Pune",
-                "Hyderabad",
-                "Bhopal",
-                "Ahmedabad",
-                "Ghaziabad",
-                "Nagpur",
-                "Visakhapatnam",
-                "Surat",
-                "Chandigarh"
+                {
+                  "name": "Delhi",
+                  "url": "#"
+                },
+                {
+                  "name": "Mumbai",
+                  "url": "#"
+                },
+                {
+                  "name": "Bengaluru",
+                  "url": "#"
+                },
+                {
+                  "name": "Lucknow",
+                  "url": "#"
+                },
+                {
+                  "name": "Kolkata",
+                  "url": "#"
+                },
+                {
+                  "name": "Noida",
+                  "url": "#"
+                },
+                {
+                  "name": "Navi Mumbai",
+                  "url": "#"
+                },
+                {
+                  "name": "Mysuru",
+                  "url": "#"
+                },
+                {
+                  "name": "Kanpur",
+                  "url": "#"
+                },
+                {
+                  "name": "Jaipur",
+                  "url": "#"
+                },
+                {
+                  "name": "Gurugram",
+                  "url": "#"
+                },
+                {
+                  "name": "Thane",
+                  "url": "#"
+                },
+                {
+                  "name": "Chennai",
+                  "url": "#"
+                },
+                {
+                  "name": "Indore",
+                  "url": "#"
+                },
+                {
+                  "name": "Udaipur",
+                  "url": "#"
+                },
+                {
+                  "name": "Faridabad",
+                  "url": "#"
+                },
+                {
+                  "name": "Pune",
+                  "url": "#"
+                },
+                {
+                  "name": "Hyderabad",
+                  "url": "#"
+                },
+                {
+                  "name": "Bhopal",
+                  "url": "#"
+                },
+                {
+                  "name": "Ahmedabad",
+                  "url": "#"
+                },
+                {
+                  "name": "Ghaziabad",
+                  "url": "#"
+                },
+                {
+                  "name": "Nagpur",
+                  "url": "#"
+                },
+                {
+                  "name": "Visakhapatnam",
+                  "url": "#"
+                },
+                {
+                  "name": "Surat",
+                  "url": "#"
+                },
+                {
+                  "name": "Chandigarh",
+                  "url": "#"
+                }
               ]
             }
           }

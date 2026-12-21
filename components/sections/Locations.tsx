@@ -37,14 +37,14 @@ export function Locations({ data }: LocationsProps) {
         <div className="grid grid-cols-2 sm:grid-cols-3 lg:grid-cols-5 gap-x-8 gap-y-3">
           {data.cities.map((city, idx) => (
             <a
-              key={`${city}-${idx}`}
-              href="#contact"
+              key={`${city.name}-${idx}`}
+              href={city.url}
               className="group flex items-center justify-between gap-2 py-1 text-sm sm:text-[15px] font-medium text-[var(--color-heading)] hover:text-[var(--color-primary)] transition-colors"
             >
               <span className="flex items-center gap-2 truncate">
                 <FaMapMarkerAlt className="h-4 w-4 shrink-0 text-[var(--color-primary)]" />
                 <span className="truncate">
-                  {data.prefix} {city}
+                  {data.prefix} {city.name}
                 </span>
               </span>
               <FaChevronRight className="h-3.5 w-3.5 shrink-0 text-[var(--color-text-muted)] group-hover:text-[var(--color-primary)] transition-colors" />

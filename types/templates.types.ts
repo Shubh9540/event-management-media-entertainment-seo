@@ -164,13 +164,18 @@ export interface GalleryData {
   items: GalleryItem[];
 }
 
+export interface LocationCity {
+  name: string;
+  url: string;
+}
+
 export interface LocationsData {
   eyebrow: string;
   titleDark: string;
   titleAccent: string;
   subtitle: string;
   prefix: string;
-  cities: string[];
+  cities: LocationCity[];
 }
 
 export interface PageComponentRef {
